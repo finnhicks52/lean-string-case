@@ -1,0 +1,7 @@
+# finnhicks52 local ignores (ccfa6b)
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+.turbo/
+.env.local
